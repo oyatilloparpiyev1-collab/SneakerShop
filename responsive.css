@@ -1,0 +1,67 @@
+/* SneakerShop — Responsive Dizayn (responsive.css) */
+@media (max-width: 1200px) {
+  .products-grid { grid-template-columns: repeat(3, 1fr); }
+  .filter-grid { grid-template-columns: repeat(3, 1fr); }
+  .footer-grid { grid-template-columns: repeat(2, 1fr); }
+}
+
+@media (max-width: 1024px) {
+  .nav-menu {
+    position: fixed;
+    top: 108px;
+    left: 0;
+    right: 0;
+    background: var(--bg-surface);
+    border-bottom: 1px solid var(--border-strong);
+    box-shadow: var(--shadow-lg);
+    padding: 18px 24px 24px;
+    transform: translateY(-130%);
+    opacity: 0;
+    visibility: hidden;
+    transition: transform 0.32s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.25s ease, visibility 0.25s ease;
+    z-index: 990;
+  }
+  .nav-menu.mobile-open { transform: translateY(0); opacity: 1; visibility: visible; }
+  .nav-list { flex-direction: column; align-items: stretch; gap: 4px; }
+  .nav-link { padding: 12px 14px; font-size: 0.96rem; }
+  .hamburger-btn { display: flex; }
+  .hero-grid { grid-template-columns: 1fr; gap: 36px; }
+  .hero-card-frame { min-height: 390px; }
+  .carousel-slide { grid-template-columns: 1fr; padding: 36px 56px 58px; text-align: center; }
+  .carousel-slide-content p, .slide-price-row, .slide-actions { margin-left: auto; margin-right: auto; justify-content: center; }
+  .product-detail-grid { grid-template-columns: 1fr; }
+}
+
+@media (max-width: 768px) {
+  .section-pad { padding: 60px 0; }
+  .auth-trigger-btn span { display: none; }
+  .auth-trigger-btn { width: 40px; height: 40px; padding: 0; border-radius: 50%; }
+  .filter-row-top { grid-template-columns: 1fr; }
+  .filter-grid { grid-template-columns: repeat(2, 1fr); }
+  .products-grid { grid-template-columns: repeat(2, 1fr); gap: 14px; }
+  .product-img-wrap { height: 175px; }
+  .product-body { padding: 13px 14px 15px; }
+  .carousel-slide { padding: 28px 20px 54px; }
+  .carousel-arrow { width: 36px; height: 36px; font-size: 0.85rem; }
+  .prev-arrow { left: 8px; }
+  .next-arrow { right: 8px; }
+  .carousel-slide-visual img { height: 220px; }
+  .footer-grid { grid-template-columns: 1fr; gap: 28px; }
+  .form-row-2 { grid-template-columns: 1fr; }
+}
+
+@media (max-width: 480px) {
+  .container { padding: 0 16px; }
+  .top-ticker { font-size: 0.7rem; }
+  .ticker-sep { display: none; }
+  .nav-container { height: 68px; }
+  .nav-menu { top: 102px; }
+  .brand-logo { font-size: 1.25rem; }
+  .logo-badge { width: 34px; height: 34px; }
+  .icon-btn { width: 36px; height: 36px; }
+  .filter-grid { grid-template-columns: 1fr; }
+  .products-grid { grid-template-columns: 1fr; }
+  .product-img-wrap { height: 210px; }
+  .hero-cta-group .btn-lg { width: 100%; }
+  .toast-container { left: 14px; right: 14px; bottom: 14px; max-width: none; }
+}

@@ -1,0 +1,605 @@
+<!DOCTYPE html>
+<html lang="uz" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="SneakerShop — 180+ original krasovkalar, 24+ mashhur brend, tezkor yetkazib berish va premium sneaker madaniyati." />
+  <title>SneakerShop — Premium Krasovkalar Internet-Do‘koni</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="responsive.css" />
+</head>
+<body>
+  <div id="preloader" class="preloader" aria-hidden="true">
+    <div class="preloader-inner">
+      <div class="preloader-logo">
+        <span class="logo-mark"><i class="fa-solid fa-bolt"></i></span>
+        <span>SneakerShop</span>
+      </div>
+      <div class="preloader-bar"><span></span></div>
+      <p>180+ krasovka va premium kolleksiya yuklanmoqda...</p>
+    </div>
+  </div>
+
+  <div id="toastContainer" class="toast-container" aria-live="polite"></div>
+
+  <div class="top-ticker">
+    <div class="container ticker-inner">
+      <span><i class="fa-solid fa-shield-halved"></i> 100% Original Kafolat &amp; StockX darajasidagi autentifikatsiya</span>
+      <span class="ticker-sep">•</span>
+      <span><i class="fa-solid fa-truck-fast"></i> Toshkent bo‘ylab 24 soatda, O‘zbekiston bo‘ylab 1–3 kunda yetkazib berish</span>
+      <span class="ticker-sep">•</span>
+      <span><i class="fa-solid fa-fire"></i> 24+ brend va 180 ta tanlangan krasovka modeli</span>
+    </div>
+  </div>
+
+  <header id="navbar" class="navbar">
+    <div class="container nav-container">
+      <a href="#home" class="brand-logo" aria-label="SneakerShop bosh sahifa">
+        <span class="logo-badge"><i class="fa-solid fa-shoe-prints"></i></span>
+        <span class="logo-text">Sneaker<strong>Shop</strong></span>
+      </a>
+
+      <nav class="nav-menu" id="navMenu" aria-label="Asosiy menyu">
+        <ul class="nav-list">
+          <li><a href="#home" class="nav-link active" data-nav="home">Bosh sahifa</a></li>
+          <li><a href="#catalog" class="nav-link" data-nav="all" data-preset="all">Barcha krasovkalar</a></li>
+          <li><a href="#brands" class="nav-link" data-nav="brands">Brendlar</a></li>
+          <li><a href="#catalog" class="nav-link" data-nav="gender" data-gender="Erkaklar">Erkaklar</a></li>
+          <li><a href="#catalog" class="nav-link" data-nav="gender" data-gender="Ayollar">Ayollar</a></li>
+          <li><a href="#catalog" class="nav-link" data-nav="gender" data-gender="Bolalar">Bolalar</a></li>
+          <li><a href="#catalog" class="nav-link" data-nav="sale" data-sale="true">Chegirmalar</a></li>
+          <li><a href="#footer" class="nav-link" data-nav="contact">Aloqa</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <button type="button" class="icon-btn" id="navSearchBtn" title="Qidiruv" aria-label="Qidiruvga o‘tish">
+          <i class="fa-solid fa-magnifying-glass"></i>
+        </button>
+
+        <button type="button" class="icon-btn" id="themeToggleBtn" title="Tun / Kun rejimi" aria-label="Tun va kun rejimini almashtirish">
+          <i class="fa-solid fa-moon" id="themeIcon"></i>
+        </button>
+
+        <button type="button" class="icon-btn cart-btn" id="openCartBtn" title="Savatcha" aria-label="Savatchani ochish">
+          <i class="fa-solid fa-bag-shopping"></i>
+          <span class="cart-badge" id="cartCountBadge">0</span>
+        </button>
+
+        <button type="button" class="btn btn-primary btn-sm auth-trigger-btn" id="openAuthBtn">
+          <i class="fa-regular fa-user"></i>
+          <span id="authBtnLabel">Ro‘yxatdan o‘tish</span>
+        </button>
+
+        <button type="button" class="hamburger-btn" id="hamburgerBtn" aria-label="Mobil menyuni ochish" aria-expanded="false">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <section id="home" class="hero-section">
+    <div class="hero-glow hero-glow-1"></div>
+    <div class="hero-glow hero-glow-2"></div>
+    <div class="container hero-grid">
+      <div class="hero-content reveal">
+        <div class="hero-pill">
+          <span class="pulse-dot"></span>
+          <span>2026 Drop • 180+ Original Sneaker</span>
+        </div>
+
+        <h1 class="hero-title">
+          Har bir qadamda <span>premium uslub</span> va tezlik
+        </h1>
+
+        <p class="hero-subtitle">
+          Nike, Adidas, Jordan, New Balance, Yeezy, Salomon va yana 20 dan ortiq jahon brendining eng sara krasovkalari. Sport, yugurish, basketbol va kundalik streetwear uchun mukammal tanlov.
+        </p>
+
+        <div class="hero-cta-group">
+          <a href="#catalog" class="btn btn-primary btn-lg" id="heroShopBtn">
+            <span>Xarid qilish</span>
+            <i class="fa-solid fa-arrow-right"></i>
+          </a>
+          <a href="#featured-carousel" class="btn btn-outline btn-lg" id="heroCollectionBtn">
+            <i class="fa-solid fa-layer-group"></i>
+            <span>Kolleksiyani ko‘rish</span>
+          </a>
+        </div>
+
+        <div class="hero-stats">
+          <div class="stat-item">
+            <strong id="heroProductCount">180+</strong>
+            <span>Krasovka modellari</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat-item">
+            <strong>24+</strong>
+            <span>Mashhur brendlar</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat-item">
+            <strong>4.9★</strong>
+            <span>Xaridorlar reytingi</span>
+          </div>
+        </div>
+
+        <div class="hero-brands-strip">
+          <span class="strip-label">Top brendlar:</span>
+          <div class="hero-brand-logos">
+            <button type="button" class="mini-brand-chip" data-quick-brand="Nike">NIKE</button>
+            <button type="button" class="mini-brand-chip" data-quick-brand="Adidas">ADIDAS</button>
+            <button type="button" class="mini-brand-chip" data-quick-brand="Jordan">JORDAN</button>
+            <button type="button" class="mini-brand-chip" data-quick-brand="New Balance">NEW BALANCE</button>
+            <button type="button" class="mini-brand-chip" data-quick-brand="Yeezy">YEEZY</button>
+            <button type="button" class="mini-brand-chip" data-quick-brand="Salomon">SALOMON</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-visual reveal">
+        <div class="hero-card-frame">
+          <div class="hero-floating-tag top-tag">
+            <i class="fa-solid fa-fire-flame-curved"></i>
+            <div>
+              <small>Hafta xiti</small>
+              <strong>Air Jordan 1 Retro High OG</strong>
+            </div>
+          </div>
+
+          <img
+            id="heroShowcaseImg"
+            src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=1200&q=85"
+            alt="SneakerShop asosiy krasovka"
+            class="hero-main-img"
+          />
+
+          <div class="hero-floating-tag bottom-tag">
+            <div>
+              <small>Maxsus narx</small>
+              <strong>$189 <del>$235</del></strong>
+            </div>
+            <button type="button" class="btn btn-primary btn-sm" id="heroQuickAddBtn">
+              <i class="fa-solid fa-plus"></i> Savatchaga
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="featured-carousel" class="carousel-section section-pad">
+    <div class="container">
+      <div class="section-header reveal">
+        <div>
+          <span class="section-eyebrow"><i class="fa-solid fa-sparkles"></i> Tanlangan kolleksiya</span>
+          <h2 class="section-title">Nike, Adidas, Jordan &amp; New Balance</h2>
+        </div>
+        <p class="section-desc">
+          Afsonaviy siluetlar va eng yangi relizlar bir joyda. Slaydlar avtomatik almashadi yoki tugmalar yordamida boshqariladi.
+        </p>
+      </div>
+
+      <div class="carousel-wrapper reveal" id="heroCarousel" tabindex="0" aria-label="Mashhur brendlar karuseli">
+        <div class="carousel-track" id="carouselTrack"></div>
+
+        <button type="button" class="carousel-arrow prev-arrow" id="carouselPrevBtn" aria-label="Oldingi slayd">
+          <i class="fa-solid fa-chevron-left"></i>
+        </button>
+        <button type="button" class="carousel-arrow next-arrow" id="carouselNextBtn" aria-label="Keyingi slayd">
+          <i class="fa-solid fa-chevron-right"></i>
+        </button>
+
+        <div class="carousel-dots" id="carouselDots" role="tablist" aria-label="Slayd nuqtalari"></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="brands" class="brands-section section-pad">
+    <div class="container">
+      <div class="section-header reveal">
+        <div>
+          <span class="section-eyebrow"><i class="fa-solid fa-crown"></i> 24+ Mashhur Brend</span>
+          <h2 class="section-title">Sevimli brendingizni tanlang</h2>
+        </div>
+        <button type="button" class="btn btn-ghost" id="resetBrandFromSectionBtn">
+          <i class="fa-solid fa-rotate-left"></i> Barcha brendlar
+        </button>
+      </div>
+
+      <div class="brands-grid reveal" id="brandsGrid"></div>
+    </div>
+  </section>
+
+  <section id="catalog" class="catalog-section section-pad">
+    <div class="container">
+      <div class="section-header reveal">
+        <div>
+          <span class="section-eyebrow"><i class="fa-solid fa-grid-2"></i> To‘liq Katalog</span>
+          <h2 class="section-title">Krasovkalar Katalogi</h2>
+        </div>
+        <div class="catalog-meta">
+          <span class="result-counter" id="resultCountText">180 ta krasovka topildi</span>
+          <button type="button" class="btn btn-outline btn-sm" id="clearAllFiltersBtn">
+            <i class="fa-solid fa-filter-circle-xmark"></i> Filterni tozalash
+          </button>
+        </div>
+      </div>
+
+      <div class="type-pills-bar reveal" id="typePillsBar" role="tablist" aria-label="Krasovka turlari"></div>
+
+      <div class="filter-panel reveal">
+        <div class="filter-row-top">
+          <div class="search-input-box">
+            <i class="fa-solid fa-magnifying-glass"></i>
+            <input
+              type="search"
+              id="searchInput"
+              placeholder="Krasovka nomi, brend yoki model bo‘yicha qidiring (masalan: Air Max, Samba, 550, Yeezy)..."
+              autocomplete="off"
+            />
+            <button type="button" class="clear-search-x" id="clearSearchBtn" title="Qidiruvni tozalash" aria-label="Qidiruvni tozalash">
+              <i class="fa-solid fa-xmark"></i>
+            </button>
+          </div>
+
+          <div class="sort-box">
+            <label for="sortSelect"><i class="fa-solid fa-arrow-down-wide-short"></i> Saralash:</label>
+            <select id="sortSelect" class="form-control">
+              <option value="popular">Eng mashhur mahsulotlar</option>
+              <option value="price-asc">Narx: Arzonidan qimmatiga</option>
+              <option value="price-desc">Narx: Qimmatidan arzoniga</option>
+              <option value="discount-desc">Eng katta chegirma</option>
+              <option value="rating-desc">Eng yuqori reyting</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="filter-grid">
+          <div class="filter-field">
+            <label for="brandFilter">Brend</label>
+            <select id="brandFilter" class="form-control">
+              <option value="all">Barcha brendlar (24+)</option>
+            </select>
+          </div>
+
+          <div class="filter-field">
+            <label for="genderFilter">Jins / Kategoriya</label>
+            <select id="genderFilter" class="form-control">
+              <option value="all">Barchasi (Erkaklar, Ayollar, Bolalar)</option>
+              <option value="Erkaklar">Erkaklar</option>
+              <option value="Ayollar">Ayollar</option>
+              <option value="Bolalar">Bolalar</option>
+              <option value="Unisex">Unisex</option>
+            </select>
+          </div>
+
+          <div class="filter-field">
+            <label for="sizeFilter">O‘lcham (EU)</label>
+            <select id="sizeFilter" class="form-control">
+              <option value="all">Barcha o‘lchamlar</option>
+              <option value="36">36 EU</option>
+              <option value="37">37 EU</option>
+              <option value="38">38 EU</option>
+              <option value="39">39 EU</option>
+              <option value="40">40 EU</option>
+              <option value="41">41 EU</option>
+              <option value="42">42 EU</option>
+              <option value="43">43 EU</option>
+              <option value="44">44 EU</option>
+              <option value="45">45 EU</option>
+            </select>
+          </div>
+
+          <div class="filter-field">
+            <label for="colorFilter">Rang</label>
+            <select id="colorFilter" class="form-control">
+              <option value="all">Barcha ranglar</option>
+              <option value="Qora">Qora</option>
+              <option value="Oq">Oq</option>
+              <option value="Qizil">Qizil</option>
+              <option value="Ko‘k">Ko‘k</option>
+              <option value="Kulrang">Kulrang</option>
+              <option value="Yashil">Yashil</option>
+              <option value="Bej">Bej</option>
+              <option value="Sariq">Sariq</option>
+            </select>
+          </div>
+
+          <div class="filter-field">
+            <label for="maxPriceRange">
+              Maksimal narx: <strong id="maxPriceLabel">$650</strong>
+            </label>
+            <input type="range" id="maxPriceRange" min="50" max="650" step="10" value="650" class="range-input" />
+          </div>
+
+          <div class="filter-field filter-checks">
+            <label class="checkbox-pill">
+              <input type="checkbox" id="saleOnlyCheckbox" />
+              <span><i class="fa-solid fa-percent"></i> Faqat chegirmadagilar</span>
+            </label>
+            <label class="checkbox-pill">
+              <input type="checkbox" id="popularOnlyCheckbox" />
+              <span><i class="fa-solid fa-fire"></i> Eng mashhurlar</span>
+            </label>
+          </div>
+        </div>
+      </div>
+
+      <div id="productsGrid" class="products-grid"></div>
+
+      <div id="emptyState" class="empty-state hidden">
+        <div class="empty-icon"><i class="fa-solid fa-shoe-prints"></i></div>
+        <h3>Mos krasovkalar topilmadi</h3>
+        <p>Qidiruv so‘zini yoki tanlangan filter parametrlarini o‘zgartirib ko‘ring.</p>
+        <button type="button" class="btn btn-primary" id="emptyResetBtn">Barcha filterlarni tiklash</button>
+      </div>
+
+      <div id="paginationBar" class="pagination-bar"></div>
+    </div>
+  </section>
+
+  <footer id="footer" class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand-col">
+          <a href="#home" class="brand-logo footer-logo">
+            <span class="logo-badge"><i class="fa-solid fa-shoe-prints"></i></span>
+            <span class="logo-text">Sneaker<strong>Shop</strong></span>
+          </a>
+          <p class="footer-about">
+            <strong>Biz haqimizda:</strong> SneakerShop — sport, basketbol, yugurish va kundalik streetwear krasovkalari bo‘yicha premium onlayn platforma. Har bir juftlik ko‘p bosqichli tekshiruvdan o‘tkaziladi.
+          </p>
+          <div class="social-links">
+            <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+              <i class="fa-brands fa-instagram"></i>
+            </a>
+            <a href="https://t.me" target="_blank" rel="noopener noreferrer" aria-label="Telegram">
+              <i class="fa-brands fa-telegram"></i>
+            </a>
+            <a href="https://youtube.com" target="_blank" rel="noopener noreferrer" aria-label="YouTube">
+              <i class="fa-brands fa-youtube"></i>
+            </a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4>Aloqa ma’lumotlari</h4>
+          <ul class="footer-list">
+            <li><i class="fa-solid fa-location-dot"></i> Toshkent sh., Amir Temur shoh ko‘chasi, 108</li>
+            <li><i class="fa-solid fa-phone"></i> <a href="tel:+998712004567">+998 (71) 200-45-67</a></li>
+            <li><i class="fa-solid fa-envelope"></i> <a href="mailto:support@sneakershop.uz">support@sneakershop.uz</a></li>
+            <li><i class="fa-solid fa-clock"></i> Har kuni: 09:00 – 23:00</li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Yetkazib berish</h4>
+          <p class="footer-small-text">
+            Toshkent bo‘ylab kuryer orqali <strong>24 soat</strong> ichida, viloyatlarga <strong>BTC / Pochta</strong> orqali <strong>1–3 ish kunida</strong> yetkazib beramiz. 14 kunlik o‘lcham almashtirish kafolati mavjud.
+          </p>
+          <h4 class="mt-16">To‘lov usullari</h4>
+          <div class="payment-badges">
+            <span class="pay-badge"><i class="fa-solid fa-credit-card"></i> Uzcard</span>
+            <span class="pay-badge"><i class="fa-solid fa-credit-card"></i> Humo</span>
+            <span class="pay-badge"><i class="fa-brands fa-cc-visa"></i> Visa</span>
+            <span class="pay-badge"><i class="fa-brands fa-cc-mastercard"></i> Mastercard</span>
+            <span class="pay-badge"><i class="fa-solid fa-wallet"></i> Click / Payme</span>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4>Tezkor havolalar</h4>
+          <ul class="footer-list links-list">
+            <li><a href="#home">Bosh sahifa</a></li>
+            <li><a href="#catalog">Barcha krasovkalar</a></li>
+            <li><a href="#brands">24+ Brendlar</a></li>
+            <li><a href="#featured-carousel">Top Kolleksiya</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; <span id="currentYear">2026</span> <strong>SneakerShop</strong>. Barcha huquqlar himoyalangan.</p>
+        <p>Original Sneaker Culture &amp; Streetwear Marketplace</p>
+      </div>
+    </div>
+  </footer>
+
+  <div id="cartOverlay" class="drawer-overlay hidden" aria-hidden="true"></div>
+  <aside id="cartDrawer" class="cart-drawer" role="dialog" aria-modal="true" aria-labelledby="cartDrawerTitle">
+    <div class="drawer-header">
+      <div class="drawer-title-group">
+        <h3 id="cartDrawerTitle"><i class="fa-solid fa-bag-shopping"></i> Savatcha</h3>
+        <span class="drawer-count-pill" id="drawerItemCount">0 ta mahsulot</span>
+      </div>
+      <button type="button" class="close-btn" id="closeCartBtn" aria-label="Savatchani yopish">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+    </div>
+
+    <div class="drawer-body" id="cartItemsContainer"></div>
+
+    <div class="drawer-footer">
+      <div class="cart-summary-rows">
+        <div class="summary-row">
+          <span>Mahsulotlar soni:</span>
+          <strong id="cartTotalQty">0 ta</strong>
+        </div>
+        <div class="summary-row">
+          <span>Yetkazib berish:</span>
+          <strong class="free-text">Bepul</strong>
+        </div>
+        <div class="summary-row total-row">
+          <span>Umumiy narx:</span>
+          <strong id="cartTotalPrice">$0.00</strong>
+        </div>
+      </div>
+
+      <div class="drawer-actions">
+        <button type="button" class="btn btn-outline btn-sm" id="clearCartBtn">
+          <i class="fa-solid fa-trash"></i> Tozalash
+        </button>
+        <button type="button" class="btn btn-primary btn-block" id="checkoutBtn">
+          <i class="fa-solid fa-check-circle"></i> Buyurtma berish
+        </button>
+      </div>
+    </div>
+  </aside>
+
+  <div id="productModalOverlay" class="modal-overlay hidden" role="dialog" aria-modal="true" aria-labelledby="detailTitle">
+    <div class="modal-card product-modal-card">
+      <button type="button" class="modal-close-btn" id="closeProductModalBtn" aria-label="Batafsil oynani yopish">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+
+      <div class="product-detail-grid" id="productDetailContent"></div>
+    </div>
+  </div>
+
+  <div id="authModalOverlay" class="modal-overlay hidden" role="dialog" aria-modal="true" aria-labelledby="authModalTitle">
+    <div class="modal-card auth-modal-card">
+      <button type="button" class="modal-close-btn" id="closeAuthModalBtn" aria-label="Oynani yopish">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+
+      <div class="auth-header">
+        <span class="logo-badge"><i class="fa-solid fa-shoe-prints"></i></span>
+        <h3 id="authModalTitle">SneakerShop Hisobi</h3>
+        <p>Maxsus droplar, chegirmalar va buyurtmalar tarixi uchun hisobingizga kiring yoki ro‘yxatdan o‘ting.</p>
+      </div>
+
+      <div class="auth-tabs" role="tablist">
+        <button type="button" class="auth-tab active" id="tabRegisterBtn" role="tab" aria-selected="true">
+          Ro‘yxatdan o‘tish
+        </button>
+        <button type="button" class="auth-tab" id="tabLoginBtn" role="tab" aria-selected="false">
+          Kirish
+        </button>
+      </div>
+
+      <form id="registerForm" class="auth-form" novalidate>
+        <div class="form-group">
+          <label for="regFullName">Ism va familiya *</label>
+          <input type="text" id="regFullName" class="form-control" placeholder="Masalan: Sardorbek Karimov" required />
+          <small class="error-text" id="errFullName"></small>
+        </div>
+
+        <div class="form-row-2">
+          <div class="form-group">
+            <label for="regPhone">Telefon raqami *</label>
+            <input type="tel" id="regPhone" class="form-control" placeholder="+998 90 123 45 67" required />
+            <small class="error-text" id="errPhone"></small>
+          </div>
+
+          <div class="form-group">
+            <label for="regEmail">Email manzil *</label>
+            <input type="email" id="regEmail" class="form-control" placeholder="name@example.com" required />
+            <small class="error-text" id="errEmail"></small>
+          </div>
+        </div>
+
+        <div class="form-row-2">
+          <div class="form-group">
+            <label for="regPassword">Parol *</label>
+            <input type="password" id="regPassword" class="form-control" placeholder="Kamida 6 belgi" required />
+            <small class="error-text" id="errPassword"></small>
+          </div>
+
+          <div class="form-group">
+            <label for="regConfirmPassword">Parolni tasdiqlash *</label>
+            <input type="password" id="regConfirmPassword" class="form-control" placeholder="Parolni qayta kiriting" required />
+            <small class="error-text" id="errConfirmPassword"></small>
+          </div>
+        </div>
+
+        <div id="authSuccessBox" class="auth-success-box hidden"></div>
+
+        <button type="submit" class="btn btn-primary btn-block">
+          <i class="fa-solid fa-user-plus"></i> Ro‘yxatdan o‘tish
+        </button>
+      </form>
+
+      <form id="loginForm" class="auth-form hidden" novalidate>
+        <div class="form-group">
+          <label for="loginEmail">Email manzil *</label>
+          <input type="email" id="loginEmail" class="form-control" placeholder="name@example.com" required />
+          <small class="error-text" id="errLoginEmail"></small>
+        </div>
+
+        <div class="form-group">
+          <label for="loginPassword">Parol *</label>
+          <input type="password" id="loginPassword" class="form-control" placeholder="Parolingizni kiriting" required />
+          <small class="error-text" id="errLoginPassword"></small>
+        </div>
+
+        <div id="loginSuccessBox" class="auth-success-box hidden"></div>
+
+        <button type="submit" class="btn btn-primary btn-block">
+          <i class="fa-solid fa-right-to-bracket"></i> Tizimga kirish
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <div id="checkoutModalOverlay" class="modal-overlay hidden" role="dialog" aria-modal="true" aria-labelledby="checkoutTitle">
+    <div class="modal-card checkout-modal-card">
+      <button type="button" class="modal-close-btn" id="closeCheckoutModalBtn" aria-label="Buyurtma oynasini yopish">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+
+      <div class="auth-header">
+        <span class="logo-badge"><i class="fa-solid fa-bag-shopping"></i></span>
+        <h3 id="checkoutTitle">Buyurtmani rasmiylashtirish</h3>
+        <p>Yetkazib berish ma’lumotlarini kiriting — menejerimiz tez orada bog‘lanadi.</p>
+      </div>
+
+      <form id="checkoutForm" class="auth-form" novalidate>
+        <div class="form-group">
+          <label for="chkName">Qabul qiluvchi ism-familiyasi *</label>
+          <input type="text" id="chkName" class="form-control" placeholder="Ism va familiya" required />
+          <small class="error-text" id="errChkName"></small>
+        </div>
+
+        <div class="form-row-2">
+          <div class="form-group">
+            <label for="chkPhone">Telefon *</label>
+            <input type="tel" id="chkPhone" class="form-control" placeholder="+998 90 123 45 67" required />
+            <small class="error-text" id="errChkPhone"></small>
+          </div>
+          <div class="form-group">
+            <label for="chkCity">Shahar / Viloyat *</label>
+            <input type="text" id="chkCity" class="form-control" placeholder="Toshkent sh." required />
+            <small class="error-text" id="errChkCity"></small>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="chkAddress">Manzil *</label>
+          <input type="text" id="chkAddress" class="form-control" placeholder="Ko‘cha, uy, mo‘ljal" required />
+          <small class="error-text" id="errChkAddress"></small>
+        </div>
+
+        <div class="checkout-total-banner">
+          <span>To‘lov summasi:</span>
+          <strong id="checkoutTotalAmount">$0.00</strong>
+        </div>
+
+        <button type="submit" class="btn btn-primary btn-block">
+          <i class="fa-solid fa-shield-check"></i> Buyurtmani tasdiqlash
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
